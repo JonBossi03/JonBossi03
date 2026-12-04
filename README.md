@@ -1,13 +1,16 @@
-<h1 align="center">Jon Gjekaj</h1> <p align="center"> <a href="https://github.com/jongjekaj"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=520&lines=SELECT+name%2C+rolle%2C+skills+FROM+jon%3B;Sch%C3%BCler+%7C+Python+%7C+Java+%7C+SQL" alt="SELECT name, rolle, skills FROM jon; Schüler, Python, Java, SQL"> </a> </p> <p align="center"> <img src="https://img.shields.io/badge/Python-3d5afe?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Java-e08a00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/SQL-171b34?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"> </p>
+<p align="center"> <img src="header.svg" alt="Jon Gjekaj – Schüler, Python, Java, SQL" width="100%"> </p> <h3 align="center">Jon | Schüler<br>Softwareentwicklung, Datenbanken und Active Directory</h3> <p align="center"><b>Software Development · Relational Databases</b></p>
 Über mich
 
-Ich möchte verstehen, wie aus Daten nützliche Programme werden. Deshalb lerne ich Python, Java und SQL und baue am liebsten Dinge, die wirklich funktionieren.
+Ich bin Jon, Schüler mit praktischer Erfahrung in Softwareentwicklung und relationalen Datenbanken.
 
-Skills
-Skill	Was ich damit mache
-Python	Skripte und Programme, die Aufgaben automatisch erledigen
-Java	Objektorientiert programmieren und Anwendungen strukturieren
-SQL	Datenbanken entwerfen und Daten gezielt abfragen
+Meine Programmiersprachen sind Java und Python, und ich arbeite mit SQL-Datenbanken. Im Active Directory habe ich großes Fachwissen. In Schulprojekten wende ich diese Kenntnisse an und baue am liebsten Dinge, die wirklich funktionieren.
+
+Technische Skills
+<p align="center"> <img src="skills.svg" alt="Skills: Python, Java, SQL, Active Directory" width="100%"> </p>
+Bereich	Technologien und Kenntnisse
+Softwareentwicklung	Bild anzeigen Bild anzeigen
+Datenbanken	Bild anzeigen
+Systeme und Infrastruktur	Bild anzeigen
 Projekt
 Rezepte-Anwendung
 
