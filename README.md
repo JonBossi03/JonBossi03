@@ -2,7 +2,7 @@
 Über mich
 
 Ich möchte verstehen, wie aus Daten nützliche Programme werden. Deshalb lerne ich Python, Java und SQL und baue am liebsten Dinge, die wirklich funktionieren.
-Window with Events noch noch Besser SuS
+Window with Events noch noch Besser SuS.
 Skills
 Skill	Was ich damit mache
 Python	Skripte und Programme, die Aufgaben automatisch erledigen
