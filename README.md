@@ -56,6 +56,41 @@ My technical background includes Java and Python development, relational databas
       Visual Studio Code · Eclipse
     </td>
   </tr>
+  
+  <tr>
+    <td><strong>Development tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vscode,eclipse&amp;theme=dark" height="40" alt="VS Code and Eclipse" /><br />
+      Visual Studio Code · Eclipse
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Networking</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-214740?style=flat-square&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Virtualization</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/VirtualBox-214740?style=flat-square&amp;logo=virtualbox&amp;logoColor=white" alt="VirtualBox" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Database tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/pgAdmin-214740?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="pgAdmin" />
+      <img src="https://img.shields.io/badge/DB_Browser-214740?style=flat-square" alt="DB Browser" />
+      <img src="https://img.shields.io/badge/MySQL_Workbench-214740?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL Workbench" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Design tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Canva-214740?style=flat-square&amp;logo=canva&amp;logoColor=white" alt="Canva" />
+    </td>
+  </tr>
+
   <tr>
     <td><strong>Structured data</strong></td>
     <td>
