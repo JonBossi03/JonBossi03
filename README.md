@@ -31,7 +31,7 @@ My technical background includes Java and Python development, relational databas
 <table>
   <tr>
     <td><strong>Languages &amp; web</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,html,css&amp;theme=dark" height="40" alt="Java, Python, HTML and CSS" /><br />Java · Python · HTML · CSS</td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,html,css&amp;theme=dark" height="40" alt="Java, Python, HTML, CSS and XML" /><br />Java · Python · HTML · CSS · XML</td>
   </tr>
   <tr>
     <td><strong>Databases</strong></td>
