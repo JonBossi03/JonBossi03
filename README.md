@@ -50,6 +50,13 @@ My technical background includes Java and Python development, relational databas
     <td><img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" height="40" alt="Git and GitHub" /><br />Git · GitHub</td>
   </tr>
   <tr>
+    <td><strong>Development tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=vscode,eclipse&amp;theme=dark" height="40" alt="VS Code and Eclipse" /><br />
+      Visual Studio Code · Eclipse
+    </td>
+  </tr>
+  <tr>
     <td><strong>Structured data</strong></td>
     <td>
       <img src="https://img.shields.io/badge/XML-214740?style=flat-square" alt="XML" />
