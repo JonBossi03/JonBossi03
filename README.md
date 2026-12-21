@@ -29,10 +29,14 @@ My technical background includes Java and Python development, relational databas
 ## Technology stack
 
 <table>
-  <tr>
-    <td><strong>Languages &amp; web</strong></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,html,css&amp;theme=dark" height="40" alt="Java, Python, HTML, CSS and XML" /><br />Java · Python · HTML · CSS · XML</td>
-  </tr>
+<tr>
+  <td><strong>Languages &amp; web</strong></td>
+  <td>
+    <img src="https://skillicons.dev/icons?i=java,python,html,css&amp;theme=dark" height="40" alt="Java, Python, HTML and CSS" />
+    <img src="https://img.shields.io/badge/XML-214740?style=flat-square&amp;logo=xml&amp;logoColor=white" height="40" alt="XML" />
+    <br />Java · Python · HTML · CSS · XML
+  </td>
+</tr>
   <tr>
     <td><strong>Databases</strong></td>
     <td><img src="https://skillicons.dev/icons?i=postgres,mysql&amp;theme=dark" height="40" alt="PostgreSQL and MySQL" /><br />SQL · PostgreSQL · MySQL</td>
